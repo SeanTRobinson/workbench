@@ -1,0 +1,12 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check.py
+      - name: Simulate the sketches on a PC
+        run: |
+          cd tools/sim
+          for t in test_*.cpp; do g++ -std=c++17 -Istub "$t" -o /tmp/t && timeout 60 /tmp/t; done

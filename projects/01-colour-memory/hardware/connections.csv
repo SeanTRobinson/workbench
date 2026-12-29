@@ -1,0 +1,10 @@
+from,to,notes
+D10,Red button,other side of button to GND
+D8,Yellow button,other side to GND
+D6,Green button,other side to GND
+D4,Blue button,other side to GND
+D9,Red LED long leg via 220 ohm,short leg to GND
+D7,Yellow LED long leg via 220 ohm,short leg to GND
+D5,Green LED long leg via 220 ohm,short leg to GND
+D3,Blue LED long leg via 220 ohm,short leg to GND
+D2,Passive buzzer + via 220 ohm,other leg to GND

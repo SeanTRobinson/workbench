@@ -1,0 +1,16 @@
+from,to,notes
+Battery + (switched),breadboard + rail,5 V
+Battery -,breadboard - rail,
++ rail,Nano 5V,pull this wire before connecting USB
++ rail,TB6612 VM and VCC,
+- rail,Nano GND and TB6612 GND,
+D5,PWMA,left speed
+D7,AIN1,left direction
+D8,AIN2,left direction
+D6,PWMB,right speed
+D10,BIN1,right direction
+D11,BIN2,right direction
+D9,STBY,enable
+AO1 / AO2,left motor,
+BO1 / BO2,right motor,
+470 uF,across + and - rails,striped leg to -

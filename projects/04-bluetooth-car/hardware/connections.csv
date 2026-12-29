@@ -1,0 +1,16 @@
+from,to,notes
+Battery + via switch,battery rail,about 10 V
+battery rail,TB6612 VM and Nano VIN,
+Nano 5V,5 V rail: TB6612 VCC and HC-05 VCC,
+GND,"common: battery, Nano, TB6612, HC-05",
+D5,PWMA,left speed
+D6,PWMB,right speed
+D7,AIN1,
+D8,AIN2,
+D9,BIN1,
+D10,BIN2,
+D12,STBY,
+D2,HC-05 TXD,
+D4,HC-05 RXD via 1 k / 2 k divider,
+AO1 / AO2,left motors in parallel,
+BO1 / BO2,right motors in parallel,

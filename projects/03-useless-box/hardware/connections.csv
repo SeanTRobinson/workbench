@@ -1,0 +1,9 @@
+from,to,notes
+Battery + via power switch,board 5 V rail,
+Battery -,board GND rail,
+board rails,Nano 5V and GND,
+D9,paw servo signal,
+D10,lid servo signal,
+D2,box switch outer pin,switch common to GND
+5 V and GND rails,both servos,
+470 uF,across the rails,striped leg to GND

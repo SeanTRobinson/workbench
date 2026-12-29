@@ -1,0 +1,16 @@
+from,to,notes
+battery + via fuse and toggle,hub BAT row,7 to 8.4 V
+BAT row,UBEC in and both TB6612 VM,
+UBEC 5 V,hub 5V row,"set to 5 V, not 6 V"
+ESP32 3V3,"hub 3V3 row: TB6612 VCC, STBY, PWMA, PWMB",
+D32 / D33,front left AIN1 / AIN2,
+D25 / D26,rear left BIN1 / BIN2,
+D16 / D17,front right AIN1 / AIN2,
+D18 / D19,rear right BIN1 / BIN2,
+D23,HC-SR04 Trig,
+D34,HC-SR04 Echo via divider,never direct
+D13,servo signal,
+D27 / D22,left / right bumper to GND,
+D21,buzzer via 220 ohm,
+D4,mode toggle to GND,closed = AUTO
+D14 / D15,MPU6050 SDA / SCL,optional

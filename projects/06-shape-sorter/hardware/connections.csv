@@ -1,0 +1,17 @@
+from,to,notes
+pack + via rocker,buck IN+,
+pack -,buck IN-,
+buck OUT+ (5.0 V),"WAGO 5 V: Nano 5V, strip 5 V, DFPlayer VCC",set before connecting anything
+buck OUT-,"WAGO GND: Nano GND, strip, DFPlayer, buttons",
+D2,circle button,
+D3,square button,
+D4,triangle button,
+D5,star button,
+D6,heart button,
+D7,hexagon button,
+D9,MODE button,
+A0,VOL button,
+D8 via 220 ohm,LED strip DIN,470 uF across strip power
+D10 via 1 k,DFPlayer RX,
+D11,DFPlayer TX,
+D12,passive buzzer +,optional

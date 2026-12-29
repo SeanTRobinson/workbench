@@ -1,0 +1,16 @@
+name: Build report
+description: You built one (or tried to). Tell us how it went.
+title: "[Build] "
+body:
+  - type: input
+    attributes: {label: Project}
+    validations: {required: true}
+  - type: dropdown
+    attributes:
+      label: How far did you get?
+      options: [Finished and working, Finished with faults, Stuck part way]
+    validations: {required: true}
+  - type: input
+    attributes: {label: Step number where you got stuck}
+  - type: textarea
+    attributes: {label: What happened, description: Please leave out personal details and location data.}
