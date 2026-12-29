@@ -6,7 +6,7 @@ A chunky shape sorter that lights up and plays sounds when the right shape goes 
 
 | | |
 |---|---|
-| **Status** | **Built, with open faults. The game firmware and sound files are not in this repository yet**, so today you can build and test the hardware but not play the games |
+| **Status** | **Built**, with open faults. **The game firmware and sound files are not in this repository yet**, so today you can build and test the hardware but not play the games |
 | **Difficulty** | 5 of 5 |
 | **Time** | About 8 hours of assembly plus long prints |
 | **Rough cost** | £45 to £70 plus filament (an estimate, excluding tools) |

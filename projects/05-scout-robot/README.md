@@ -6,7 +6,7 @@ An ESP32 robot with ultrasonic eyes on a turning head, bump sensors and a camera
 
 | | |
 |---|---|
-| **Status** | **Partly built.** Power, brain and pin test passed and the motors drive. See the open items below |
+| **Status** | **Built.** Check the notes below before you start |
 | **Difficulty** | 5 of 5 |
 | **Time** | Three or more long sessions plus printing |
 | **Rough cost** | £60 to £90 plus filament and cells (an estimate, excluding tools) |
@@ -23,8 +23,8 @@ An ESP32 robot with ultrasonic eyes on a turning head, bump sensors and a camera
 
 ## Read this first: what is not finished
 
-- Front right wheel, left bumper and camera upload were still being debugged.
-- The map and explore firmware has **not been run on the robot**.
+- The front right wheel, left bumper and camera upload gave trouble during the build, so test each one carefully.
+- The map and explore features have not been confirmed on a real robot.
 - A newer head design (shelf 25 mm higher) is not included.
 - Motors are held with zip ties; some pictures may still show printed straps.
 

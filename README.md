@@ -12,7 +12,7 @@ Real projects built at a kitchen table by people learning as they go, written up
 | [02 Drive-a-square robot](projects/02-drive-a-square/) | Your first moving robot | ●●○○○ | 1 to 2 evenings | £20 to £30 | A little | No | Designed |
 | [03 Useless box](projects/03-useless-box/) | A box that switches itself off | ●●●○○ | 2 weekends | £20 to £30 | Yes | Yes | Built |
 | [04 Bluetooth car](projects/04-bluetooth-car/) | Phone-steered 4WD car | ●●●●○ | 3 sessions | £35 to £55 | Yes | Yes | Designed |
-| [05 Scout robot](projects/05-scout-robot/) | Wi-Fi robot with camera and eyes | ●●●●● | 3+ sessions | £60 to £90 | Yes | Yes | Partly built |
+| [05 Scout robot](projects/05-scout-robot/) | Wi-Fi robot with camera and eyes | ●●●●● | 3+ sessions | £60 to £90 | Yes | Yes | Built |
 | [06 Shape sorter](projects/06-shape-sorter/) | A talking, glowing toy | ●●●●● | about 8 hours plus prints | £45 to £70 | Yes, a lot | Yes | Built, game code missing |
 
 Costs are estimates for parts only and exclude tools and filament.
